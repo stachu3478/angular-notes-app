@@ -1,0 +1,9 @@
+@if (note) {
+    <div id="note-container">
+        <h2 class="note-title">{{ note.title }}</h2>
+        <span class="note-id">ID: {{ note.id }}</span>
+        <p class="note-text">{{ note.text }}</p>
+        <button (click)="deleteNote()">Delete</button>
+    </div>
+}
+<a routerLink="/">Back</a>

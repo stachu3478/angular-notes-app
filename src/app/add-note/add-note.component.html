@@ -1,0 +1,13 @@
+<form [formGroup]="addNoteForm" (ngSubmit)="addNote()">
+  <div>
+    <label for="note-title">Title: 
+      <input id="note-title" formControlName="title" />
+    </label>
+  </div>
+  <div>
+    <label for="note-text">Text: 
+      <textarea id="note-text" formControlName="text"></textarea>
+    </label>
+  </div>
+  <input type="submit" value="Add Note" [disabled]="addNoteForm.invalid"/>
+</form>

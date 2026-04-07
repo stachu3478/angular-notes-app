@@ -1,0 +1,13 @@
+<div class="content">
+    <a routerLink="new">Add New</a>
+    <ul>
+        @for (note of notes; track note.id) {
+            <li>
+                <h2>{{ note.title }}</h2>
+                <p>{{ note.text }}</p>
+                <a [routerLink]="'notes/' + note.id">Show</a>
+            </li>
+        }
+    </ul>
+</div>
+
